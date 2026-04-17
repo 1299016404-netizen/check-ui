@@ -1,0 +1,222 @@
+{
+  "name": "mobile-ui",
+  "canvas": {
+    "width": 390,
+    "height": 844,
+    "background": "#F5F7FA"
+  },
+  "expected": {
+    "platform": "ios",
+    "notes": "System UI chrome differs on purpose and should be ignored during the compare."
+  },
+  "figma": {
+    "tokens": {
+      "typography": [
+        { "font_size": "30px", "font_weight": "700", "line_height": "36px" },
+        { "font_size": "16px", "font_weight": "400", "line_height": "24px" },
+        { "font_size": "18px", "font_weight": "700", "line_height": "24px" }
+      ],
+      "colors": ["#101828", "#475467", "#175CD3", "#FFFFFF"],
+      "spacing": ["24px", "16px 24px 16px 24px"],
+      "radius": ["14px", "28px"],
+      "shadows": ["0 18px 40px rgba(16, 24, 40, 0.08)"]
+    },
+    "nodes": [
+      {
+        "id": "status-bar",
+        "name": "Status Bar",
+        "type": "FRAME",
+        "compare": false,
+        "bbox": { "x": 0, "y": 0, "width": 390, "height": 20 },
+        "styles": {
+          "backgroundColor": "#F5F7FA"
+        }
+      },
+      {
+        "id": "mobile-card",
+        "name": "Mobile Card",
+        "type": "FRAME",
+        "data_ui": "mobile-card",
+        "selector": ".mobile-card",
+        "bbox": { "x": 24, "y": 96, "width": 342, "height": 260 },
+        "styles": {
+          "backgroundColor": "#FFFFFF",
+          "borderRadius": "28px",
+          "padding": "24px 24px 24px 24px"
+        }
+      },
+      {
+        "id": "mobile-title",
+        "name": "Mobile Title",
+        "type": "TEXT",
+        "data_ui": "mobile-title",
+        "selector": ".mobile-card__title",
+        "parent_id": "mobile-card",
+        "text": "Verify your account",
+        "bbox": { "x": 48, "y": 128, "width": 260, "height": 36 },
+        "styles": {
+          "fontSize": "30px",
+          "fontWeight": "700",
+          "lineHeight": "36px",
+          "color": "#101828"
+        }
+      },
+      {
+        "id": "mobile-body",
+        "name": "Mobile Body",
+        "type": "TEXT",
+        "selector": ".mobile-card__body",
+        "parent_id": "mobile-card",
+        "text": "Use the code we just sent to continue.",
+        "bbox": { "x": 48, "y": 180, "width": 270, "height": 48 },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "color": "#475467"
+        }
+      },
+      {
+        "id": "mobile-button",
+        "name": "Mobile Button",
+        "type": "FRAME",
+        "data_ui": "mobile-button",
+        "selector": ".mobile-card__button",
+        "parent_id": "mobile-card",
+        "bbox": { "x": 48, "y": 288, "width": 294, "height": 56 },
+        "styles": {
+          "backgroundColor": "#175CD3",
+          "borderRadius": "14px",
+          "padding": "16px 24px 16px 24px"
+        }
+      },
+      {
+        "id": "mobile-button-text",
+        "name": "Mobile Button Text",
+        "type": "TEXT",
+        "data_ui": "mobile-button-text",
+        "selector": ".mobile-card__button-text",
+        "parent_id": "mobile-button",
+        "text": "Continue",
+        "bbox": { "x": 150, "y": 304, "width": 92, "height": 24 },
+        "styles": {
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "lineHeight": "24px",
+          "color": "#FFFFFF"
+        }
+      },
+      {
+        "id": "home-indicator",
+        "name": "Home Indicator",
+        "type": "FRAME",
+        "compare": false,
+        "bbox": { "x": 132, "y": 825, "width": 126, "height": 5 },
+        "styles": {
+          "backgroundColor": "#0F172A",
+          "borderRadius": "3px"
+        }
+      }
+    ]
+  },
+  "page": {
+    "tokens": {},
+    "nodes": [
+      {
+        "id": "status-bar-page",
+        "name": "Status Bar",
+        "type": "FRAME",
+        "compare": false,
+        "bbox": { "x": 0, "y": 0, "width": 390, "height": 20 },
+        "styles": {
+          "backgroundColor": "#E4E7EC"
+        }
+      },
+      {
+        "id": "mobile-card-page",
+        "name": "Mobile Card",
+        "type": "FRAME",
+        "data_ui": "mobile-card",
+        "selector": ".mobile-card",
+        "bbox": { "x": 24, "y": 96, "width": 342, "height": 260 },
+        "styles": {
+          "backgroundColor": "#FFFFFF",
+          "borderRadius": "28px",
+          "padding": "24px 24px 24px 24px"
+        }
+      },
+      {
+        "id": "mobile-title-page",
+        "name": "Mobile Title",
+        "type": "TEXT",
+        "data_ui": "mobile-title",
+        "selector": ".mobile-card__title",
+        "parent_id": "mobile-card-page",
+        "text": "Verify your account",
+        "bbox": { "x": 48, "y": 128, "width": 260, "height": 36 },
+        "styles": {
+          "fontSize": "30px",
+          "fontWeight": "700",
+          "lineHeight": "36px",
+          "color": "#101828"
+        }
+      },
+      {
+        "id": "mobile-body-page",
+        "name": "Mobile Body",
+        "type": "TEXT",
+        "selector": ".mobile-card__body",
+        "parent_id": "mobile-card-page",
+        "text": "Use the code we just sent to continue.",
+        "bbox": { "x": 48, "y": 180, "width": 270, "height": 48 },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "color": "#475467"
+        }
+      },
+      {
+        "id": "mobile-button-page",
+        "name": "Mobile Button",
+        "type": "FRAME",
+        "data_ui": "mobile-button",
+        "selector": ".mobile-card__button",
+        "parent_id": "mobile-card-page",
+        "bbox": { "x": 44, "y": 288, "width": 302, "height": 56 },
+        "styles": {
+          "backgroundColor": "#175CD3",
+          "borderRadius": "14px",
+          "padding": "16px 20px 16px 20px"
+        }
+      },
+      {
+        "id": "mobile-button-text-page",
+        "name": "Mobile Button Text",
+        "type": "TEXT",
+        "data_ui": "mobile-button-text",
+        "selector": ".mobile-card__button-text",
+        "parent_id": "mobile-button-page",
+        "text": "Continue",
+        "bbox": { "x": 150, "y": 304, "width": 92, "height": 24 },
+        "styles": {
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "lineHeight": "24px",
+          "color": "#FFFFFF"
+        }
+      },
+      {
+        "id": "home-indicator-page",
+        "name": "Home Indicator",
+        "type": "FRAME",
+        "compare": false,
+        "bbox": { "x": 132, "y": 825, "width": 126, "height": 5 },
+        "styles": {
+          "backgroundColor": "#98A2B3",
+          "borderRadius": "3px"
+        }
+      }
+    ]
+  }
+}

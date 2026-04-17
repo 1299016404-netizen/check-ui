@@ -1,0 +1,292 @@
+{
+  "name": "desktop-web",
+  "canvas": {
+    "width": 1280,
+    "height": 820,
+    "background": "#F5F7FA"
+  },
+  "expected": {
+    "mapping_examples": {
+      "data_ui": "checkout-title",
+      "text_fallback": "checkout-subtitle",
+      "ambiguous": "support-note"
+    },
+    "severity_examples": {
+      "p0": "text",
+      "p1": "padding",
+      "p2": "border-radius"
+    }
+  },
+  "figma": {
+    "tokens": {
+      "typography": [
+        { "font_size": "40px", "font_weight": "700", "line_height": "48px" },
+        { "font_size": "21px", "font_weight": "400", "line_height": "32px" },
+        { "font_size": "24px", "font_weight": "700", "line_height": "28px" }
+      ],
+      "colors": ["#101828", "#475467", "#667085", "#175CD3", "#FFFFFF"],
+      "spacing": ["16px", "24px", "48px 44px 52px 44px"],
+      "radius": ["8px", "24px"],
+      "shadows": ["0 18px 40px rgba(16, 24, 40, 0.08)"]
+    },
+    "nodes": [
+      {
+        "id": "checkout-title",
+        "name": "Checkout Title",
+        "type": "TEXT",
+        "data_ui": "checkout-title",
+        "selector": ".checkout__title",
+        "text": "Checkout (Preview)",
+        "bbox": { "x": 88, "y": 88, "width": 420, "height": 48 },
+        "styles": {
+          "fontSize": "40px",
+          "fontWeight": "700",
+          "lineHeight": "48px",
+          "color": "#101828"
+        }
+      },
+      {
+        "id": "checkout-subtitle",
+        "name": "Checkout Subtitle",
+        "type": "TEXT",
+        "selector": ".checkout__subtitle",
+        "text": "All fields are required (VAT included)",
+        "bbox": { "x": 88, "y": 148, "width": 560, "height": 32 },
+        "styles": {
+          "fontSize": "21px",
+          "fontWeight": "400",
+          "lineHeight": "32px",
+          "color": "#475467"
+        }
+      },
+      {
+        "id": "checkout-card",
+        "name": "Checkout Card",
+        "type": "FRAME",
+        "data_ui": "checkout-card",
+        "selector": ".checkout__card",
+        "bbox": { "x": 72, "y": 220, "width": 560, "height": 300 },
+        "styles": {
+          "backgroundColor": "#FFFFFF",
+          "borderRadius": "24px",
+          "padding": "48px 44px 52px 44px",
+          "boxShadow": "0 18px 40px rgba(16, 24, 40, 0.08)"
+        }
+      },
+      {
+        "id": "primary-action-label",
+        "name": "Primary Action Label",
+        "type": "TEXT",
+        "data_ui": "primary-action-label",
+        "selector": ".checkout__primary-label",
+        "parent_id": "checkout-card",
+        "text": "Primary action",
+        "bbox": { "x": 116, "y": 268, "width": 220, "height": 24 },
+        "styles": {
+          "fontSize": "18px",
+          "fontWeight": "700",
+          "lineHeight": "24px",
+          "color": "#344054"
+        }
+      },
+      {
+        "id": "secondary-label",
+        "name": "Secondary Label",
+        "type": "TEXT",
+        "data_ui": "secondary-label",
+        "selector": ".checkout__secondary-label",
+        "parent_id": "checkout-card",
+        "text": "Secondary label (BETA)",
+        "bbox": { "x": 116, "y": 304, "width": 280, "height": 24 },
+        "styles": {
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "color": "#667085"
+        }
+      },
+      {
+        "id": "continue-button",
+        "name": "Continue Button",
+        "type": "FRAME",
+        "data_ui": "continue-button",
+        "selector": ".checkout__cta",
+        "parent_id": "checkout-card",
+        "bbox": { "x": 116, "y": 360, "width": 220, "height": 64 },
+        "styles": {
+          "backgroundColor": "#175CD3",
+          "borderRadius": "8px",
+          "padding": "16px 24px 16px 24px"
+        }
+      },
+      {
+        "id": "continue-button-text",
+        "name": "Continue Button Text",
+        "type": "TEXT",
+        "data_ui": "continue-button-text",
+        "selector": ".checkout__cta-text",
+        "parent_id": "continue-button",
+        "text": "Continue",
+        "bbox": { "x": 168, "y": 377, "width": 120, "height": 28 },
+        "styles": {
+          "fontSize": "24px",
+          "fontWeight": "700",
+          "lineHeight": "28px",
+          "color": "#FFFFFF"
+        }
+      },
+      {
+        "id": "support-note",
+        "name": "Support Note",
+        "type": "TEXT",
+        "selector": ".checkout__support-note",
+        "text": "Support note",
+        "bbox": { "x": 760, "y": 260, "width": 140, "height": 20 },
+        "styles": {
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "#667085"
+        }
+      }
+    ]
+  },
+  "page": {
+    "tokens": {},
+    "nodes": [
+      {
+        "id": "checkout-title-page",
+        "name": "Checkout Title",
+        "type": "TEXT",
+        "data_ui": "checkout-title",
+        "selector": ".checkout__title",
+        "text": "Checkout (Preview)",
+        "bbox": { "x": 88, "y": 90, "width": 400, "height": 44 },
+        "styles": {
+          "fontSize": "36px",
+          "fontWeight": "400",
+          "lineHeight": "44px",
+          "color": "#101828"
+        }
+      },
+      {
+        "id": "checkout-subtitle-page",
+        "name": "Checkout Subtitle",
+        "type": "TEXT",
+        "selector": ".checkout__subtitle",
+        "text": "All fields are required (VAT included)",
+        "bbox": { "x": 88, "y": 148, "width": 560, "height": 32 },
+        "styles": {
+          "fontSize": "21px",
+          "fontWeight": "400",
+          "lineHeight": "32px",
+          "color": "#475467"
+        }
+      },
+      {
+        "id": "checkout-card-page",
+        "name": "Checkout Card",
+        "type": "FRAME",
+        "data_ui": "checkout-card",
+        "selector": ".checkout__card",
+        "bbox": { "x": 72, "y": 220, "width": 560, "height": 300 },
+        "styles": {
+          "backgroundColor": "#FFFFFF",
+          "borderRadius": "24px",
+          "padding": "48px 44px 52px 44px",
+          "boxShadow": "0 18px 40px rgba(16, 24, 40, 0.08)"
+        }
+      },
+      {
+        "id": "primary-action-label-page",
+        "name": "Primary Action Label",
+        "type": "TEXT",
+        "data_ui": "primary-action-label",
+        "selector": ".checkout__primary-label",
+        "parent_id": "checkout-card-page",
+        "text": "Primary action",
+        "bbox": { "x": 132, "y": 278, "width": 220, "height": 22 },
+        "styles": {
+          "fontSize": "17px",
+          "fontWeight": "400",
+          "lineHeight": "22px",
+          "color": "#344054"
+        }
+      },
+      {
+        "id": "secondary-label-page",
+        "name": "Secondary Label",
+        "type": "TEXT",
+        "data_ui": "secondary-label",
+        "selector": ".checkout__secondary-label",
+        "parent_id": "checkout-card-page",
+        "text": "Secondary label",
+        "bbox": { "x": 132, "y": 324, "width": 220, "height": 22 },
+        "styles": {
+          "fontSize": "15px",
+          "fontWeight": "400",
+          "lineHeight": "22px",
+          "color": "#667085"
+        }
+      },
+      {
+        "id": "continue-button-page",
+        "name": "Continue Button",
+        "type": "FRAME",
+        "data_ui": "continue-button",
+        "selector": ".checkout__cta",
+        "parent_id": "checkout-card-page",
+        "bbox": { "x": 116, "y": 360, "width": 220, "height": 64 },
+        "styles": {
+          "backgroundColor": "#B42318",
+          "borderRadius": "4px",
+          "padding": "16px 16px 16px 16px"
+        }
+      },
+      {
+        "id": "continue-button-text-page",
+        "name": "Continue Button Text",
+        "type": "TEXT",
+        "data_ui": "continue-button-text",
+        "selector": ".checkout__cta-text",
+        "parent_id": "continue-button-page",
+        "text": "Continue",
+        "bbox": { "x": 154, "y": 380, "width": 112, "height": 26 },
+        "styles": {
+          "fontSize": "22px",
+          "fontWeight": "400",
+          "lineHeight": "26px",
+          "color": "#FFFFFF"
+        }
+      },
+      {
+        "id": "support-note-left",
+        "name": "Support Note Left",
+        "type": "TEXT",
+        "selector": ".checkout__support-note:nth-of-type(1)",
+        "text": "Support note",
+        "bbox": { "x": 752, "y": 260, "width": 140, "height": 20 },
+        "styles": {
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "#667085"
+        }
+      },
+      {
+        "id": "support-note-right",
+        "name": "Support Note Right",
+        "type": "TEXT",
+        "selector": ".checkout__support-note:nth-of-type(2)",
+        "text": "Support note",
+        "bbox": { "x": 776, "y": 260, "width": 140, "height": 20 },
+        "styles": {
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "color": "#667085"
+        }
+      }
+    ]
+  }
+}
